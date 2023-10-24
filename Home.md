@@ -17,10 +17,12 @@
 ### header 3
 #### header 4 
 ##### header 5
+
 <div align = "left">
 <a href="https://www.youtube.com/watch?v=39qIRWdpM7Y"> 
 <img src="https://img.youtube.com/vi/39qIRWdpM7Y/0.jpg">
-/div>
+</a>
+</div>
 
 
 
