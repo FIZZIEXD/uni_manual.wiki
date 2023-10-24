@@ -4,6 +4,9 @@
 --- | --- | --- 
 | text 1 | text2 | text 3 |
 | text 4 | text 5 | text 6 |
+
+![pic1](https://github.com/FIZZIEXD/uni_manual/blob/main/beautiful-wooden-pathway-going-breathtaking-colorful-trees-forest.jpg)
+
 ### header 3
 #### header 4 
 ##### header 5
