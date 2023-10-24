@@ -9,7 +9,7 @@
 
 [Test link ](https://github.com/FIZZIEXD/uni_manual/blob/main/as.txt)
 
-mailto:kudret.davudov@proton.me
+(mailto):kudret.davudov@proton.me
 
 ### header 3
 #### header 4 
