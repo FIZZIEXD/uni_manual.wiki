@@ -9,7 +9,7 @@
 
 [Test link ](https://github.com/FIZZIEXD/uni_manual/blob/main/as.txt)
 
-[Contact Us](mailto:admin@w3schools.io)
+[Contact Us](mailto:87441216+FIZZIEXD@users.noreply.github.com)
 
 ### header 3
 #### header 4 
